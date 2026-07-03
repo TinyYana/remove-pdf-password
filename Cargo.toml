@@ -1,0 +1,12 @@
+[package]
+name = "remove-pdf-password"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+clap = { version = "4.5", features = ["derive"] }
+eframe = "0.31"
+lopdf = "0.43"
+rfd = "0.15"
+rpassword = "7.3"
+thiserror = "2.0"
